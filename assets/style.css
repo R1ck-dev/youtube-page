@@ -1,0 +1,38 @@
+* {
+    font-family: 'Raleway', sans-serif;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.head-bar img {
+    width: 100%;
+    border-bottom: 1px solid grey;
+}
+
+.video-and-sidebar {
+    display: flex;
+    /* flex-direction: row; é o padrão, então é opcional */
+    /* flex-wrap: nowrap; é o padrão, então é opcional */
+    column-gap: 15px;
+}
+
+.video-and-sidebar section {
+    flex-grow: 3;
+    margin: 5px 5px 10px 10px;
+}
+
+.video-and-sidebar section #watching-video{
+    /* padding: 5px 5px 10px 10px; */
+    width: 100%;
+}
+
+.video-and-sidebar nav {
+    flex-grow: 1;
+    margin: 5px 5px 10px 0px;
+}
+
+.video-and-sidebar nav #sidebar{
+    /* padding: 5px 10px 10px 0; */
+    width: 100%;
+}
